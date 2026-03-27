@@ -1,0 +1,22 @@
+{
+  "name": "omniscope",
+  "version": "0.1.0",
+  "description": "Codex plugin for safe Omniscope workflow and project operations via MCP or direct API calls.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Omniscope",
+    "shortDescription": "Run workflows and create projects safely",
+    "longDescription": "A simple Codex plugin for running Omniscope workflow jobs and creating projects with explicit safety checks. Supports MCP tools and direct REST execution.",
+    "developerName": "Visokio",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use Omniscope to run this workflow and monitor it until completion.",
+      "Use Omniscope to create a new project from this uploaded file and template."
+    ]
+  }
+}

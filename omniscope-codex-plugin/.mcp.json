@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "omniscope-workflow": {
+      "command": "node",
+      "args": [
+        "./omniscope-workflow-mcp/dist/server.js"
+      ],
+      "env": {
+        "OMNI_BASE_URL": "https://your-omniscope-host.example.com",
+        "OMNI_BASIC_USERNAME": "workflow-user",
+        "OMNI_BASIC_PASSWORD": "workflow-password",
+        "OMNI_ALLOWED_PROJECT_PREFIXES": "/_global_",
+        "OMNI_TIMEOUT_MS": "15000",
+        "PORT": "3000"
+      }
+    }
+  }
+}
